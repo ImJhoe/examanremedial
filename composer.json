@@ -1,0 +1,17 @@
+{
+    "name": "user/remedial4to",
+    "autoload": {
+        "psr-4": {
+            "User\\Remedial4to\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "MrMatador123",
+            "email": "juniorpilataxi11@gmail.com"
+        }
+    ],
+    "require": {
+        "firebase/php-jwt": "^6.11"
+    }
+}
